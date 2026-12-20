@@ -1,0 +1,23 @@
+# Dataset & serialized model artifacts (large/reproducible files)
+data/*.csv
+data/*.zip
+models/*.joblib
+models/*.pkl
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
